@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Theo dõi tiến độ dự án và thời hạn nộp báo cáo.">
+    <title>Project Milestone | Quản lý tiến độ dự án</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="countdown.js" defer></script>
+    <script src="submission.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <div class="page-header__inner">
+            <a class="brand-link" href="#overview" aria-label="Project Milestone, về tổng quan">
+                <span class="brand-logo" aria-hidden="true">PM</span>
+                <span class="brand-text">
+                    <strong>Project Milestone</strong>
+                    <small>Quản lý tiến độ dự án</small>
+                </span>
+            </a>
+            <nav class="main-navigation" aria-label="Điều hướng chính">
+                <ul class="main-navigation__list">
+                    <li><a href="#overview">Tổng quan</a></li>
+                    <li><a href="#project-timeline">Timeline</a></li>
+                    <li><a href="#submit-project">Nộp dự án</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero-banner" aria-labelledby="page-title">
+            <div class="hero-content">
+                <p class="section-eyebrow">PROJECT AND REPORT MANAGEMENT</p>
+                <h1 class="hero-title" id="page-title">Theo dõi tiến độ dự án</h1>
+                <p class="hero-project-name">
+                    Quản lý các cột mốc, báo cáo và liên kết nộp bài của nhóm bạn.
+                </p>
+            </div>
+            <a class="btn btn-white" href="#submit-project">Nộp liên kết dự án</a>
+        </section>
+
+        <section class="overview-section" id="overview" aria-labelledby="overview-title">
+            <div class="section-header-bar">
+                <div>
+                    <p class="section-eyebrow">TỔNG QUAN</p>
+                    <h2 class="section-title" id="overview-title">Tiến độ các cột mốc</h2>
+                    <p class="section-subtitle">Số liệu mẫu được cập nhật khi nộp báo cáo tiến độ.</p>
+                </div>
+            </div>
+            <dl class="kpi-grid">
+                <div class="kpi-card kpi-card--total">
+                    <dt class="kpi-label">Tổng cột mốc</dt>
+                    <dd class="kpi-value" id="stat-total">4</dd>
+                </div>
+                <div class="kpi-card kpi-card--submitted">
+                    <dt class="kpi-label">Đã nộp</dt>
+                    <dd class="kpi-value" id="stat-submitted">2</dd>
+                </div>
+                <div class="kpi-card kpi-card--pending">
+                    <dt class="kpi-label">Chưa nộp</dt>
+                    <dd class="kpi-value" id="stat-pending">1</dd>
+                </div>
+                <div class="kpi-card kpi-card--overdue">
+                    <dt class="kpi-label">Trễ hạn</dt>
+                    <dd class="kpi-value" id="stat-overdue">1</dd>
+                </div>
+            </dl>
+        </section>
+
+        <section class="timeline-section" id="project-timeline" aria-labelledby="timeline-title">
+            <div class="section-header-bar">
+                <div>
+                    <p class="section-eyebrow">DEADLINE</p>
+                    <h2 class="section-title" id="timeline-title">Project Timeline</h2>
+                    <p class="section-subtitle">Các cột mốc được sắp xếp theo thời hạn nộp.</p>
+                </div>
+            </div>
+
+            <div class="timeline-wrapper">
+                <ol class="timeline-list">
+                    <li class="timeline-item timeline-item--submitted" data-status="submitted">
+                        <article class="milestone-card">
+                            <header class="milestone-card-header">
+                                <div class="milestone-title-wrap">
+                                    <h3 class="milestone-title">Topic Registration</h3>
+                                </div>
+                                <span class="badge badge--submitted">Đã nộp</span>
+                            </header>
+                            <p class="milestone-desc">Đăng ký đề tài và mô tả ngắn gọn mục tiêu dự án.</p>
+                            <div class="milestone-dates">
+                                <span class="date-chip">
+                                    Hạn nộp:
+                                    <time datetime="2026-09-15T23:59:00+07:00">15/09/2026, 23:59</time>
+                                </span>
+                            </div>
+                            <div class="milestone-submission-box">
+                                <div class="submission-link-info">
+                                    <span class="platform-tag">Đã nộp</span>
+                                    <a class="submission-url" href="https://example.com/topic-registration">
+                                        Xem đăng ký đề tài
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="timeline-item timeline-item--submitted" data-status="submitted">
+                        <article class="milestone-card">
+                            <header class="milestone-card-header">
+                                <div class="milestone-title-wrap">
+                                    <h3 class="milestone-title">Project Proposal</h3>
+                                </div>
+                                <span class="badge badge--submitted">Đã nộp</span>
+                            </header>
+                            <p class="milestone-desc">Nộp đề cương dự án, kế hoạch thực hiện và phân công công việc.</p>
+                            <div class="milestone-dates">
+                                <span class="date-chip">
+                                    Hạn nộp:
+                                    <time datetime="2026-10-01T23:59:00+07:00">01/10/2026, 23:59</time>
+                                </span>
+                            </div>
+                            <div class="milestone-submission-box">
+                                <div class="submission-link-info">
+                                    <span class="platform-tag">Đã nộp</span>
+                                    <a class="submission-url" href="https://example.com/project-proposal">
+                                        Xem đề cương dự án
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="timeline-item timeline-item--overdue" data-status="overdue">
+                        <article class="milestone-card">
+                            <header class="milestone-card-header">
+                                <div class="milestone-title-wrap">
+                                    <h3 class="milestone-title">Final Report</h3>
+                                </div>
+                                <span class="badge badge--overdue">Trễ hạn</span>
+                            </header>
+                            <p class="milestone-desc">Nộp báo cáo cuối cùng, tổng kết kết quả và tài liệu dự án.</p>
+                            <div class="milestone-dates">
+                                <span class="date-chip">
+                                    Hạn nộp:
+                                    <time datetime="2026-11-15T23:59:00+07:00">15/11/2026, 23:59</time>
+                                </span>
+                            </div>
+                            <p class="milestone-note-preview">Chưa ghi nhận thông tin nộp.</p>
+                        </article>
+                    </li>
+
+                    <li
+                        class="timeline-item timeline-item--pending"
+                        data-status="pending"
+                        id="progress-report-item"
+                    >
+                        <article class="milestone-card">
+                            <header class="milestone-card-header">
+                                <div class="milestone-title-wrap">
+                                    <h3 class="milestone-title">Progress Report</h3>
+                                </div>
+                                <span
+                                    class="badge badge--pending"
+                                    id="progress-report-badge"
+                                >Chưa nộp</span>
+                            </header>
+                            <p class="milestone-desc">
+                                Báo cáo tiến độ, kết quả đã đạt được và công việc tiếp theo.
+                            </p>
+                            <div class="milestone-dates">
+                                <span class="date-chip">
+                                    Hạn nộp:
+                                    <time
+                                        id="progress-report-deadline"
+                                        datetime="2026-12-15T23:59:00+07:00"
+                                    >15/12/2026, 23:59</time>
+                                </span>
+                            </div>
+                            <p class="milestone-note-preview" id="progress-report-pending">
+                                Chưa có thông tin nộp.
+                            </p>
+                            <div class="milestone-submission-box" id="progress-report-submission" hidden>
+                                <div class="submission-link-info">
+                                    <span class="platform-tag">Liên kết đã nộp</span>
+                                    <a
+                                        class="submission-url"
+                                        id="progress-report-link"
+                                        href="https://example.com"
+                                    >Xem dự án</a>
+                                </div>
+                                <span class="submission-time" id="progress-report-time"></span>
+                            </div>
+                        </article>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section
+            class="countdown-section card"
+            id="countdown"
+            aria-labelledby="countdown-title"
+            data-deadline="2026-12-15T23:59:00+07:00"
+        >
+            <div class="card-header">
+                <div>
+                    <p class="section-eyebrow">MỐC TIẾP THEO</p>
+                    <h2 class="card-title" id="countdown-title">Đếm ngược đến Progress Report</h2>
+                </div>
+                <span class="countdown-status-chip" id="countdown-status" aria-live="polite">
+                    Đang tính thời gian
+                </span>
+            </div>
+            <div class="countdown-target-info">
+                <strong>Hạn nộp báo cáo</strong>
+                <time
+                    id="countdown-deadline-label"
+                    datetime="2026-12-15T23:59:00+07:00"
+                >15/12/2026, 23:59 (giờ Việt Nam)</time>
+            </div>
+            <div class="countdown-grid" aria-label="Thời gian còn lại">
+                <div class="countdown-unit">
+                    <span class="countdown-number" id="countdown-days">00</span>
+                    <span class="countdown-label">Ngày</span>
+                </div>
+                <span class="countdown-sep" aria-hidden="true">:</span>
+                <div class="countdown-unit">
+                    <span class="countdown-number" id="countdown-hours">00</span>
+                    <span class="countdown-label">Giờ</span>
+                </div>
+                <span class="countdown-sep" aria-hidden="true">:</span>
+                <div class="countdown-unit">
+                    <span class="countdown-number" id="countdown-minutes">00</span>
+                    <span class="countdown-label">Phút</span>
+                </div>
+                <span class="countdown-sep" aria-hidden="true">:</span>
+                <div class="countdown-unit">
+                    <span class="countdown-number" id="countdown-seconds">00</span>
+                    <span class="countdown-label">Giây</span>
+                </div>
+            </div>
+            <p class="countdown-readable" id="countdown-message" aria-live="polite"></p>
+        </section>
+
+        <section class="submission-section card" id="submit-project" aria-labelledby="submission-title">
+            <div class="card-header">
+                <div>
+                    <p class="section-eyebrow">NỘP BÀI</p>
+                    <h2 class="card-title" id="submission-title">Gửi liên kết dự án</h2>
+                    <p class="section-subtitle">
+                        Bản demo lưu thông tin trên trình duyệt này, không gửi lên máy chủ.
+                    </p>
+                </div>
+                <span class="badge badge--pending submission-status-badge" id="submission-badge">
+                    Chưa nộp
+                </span>
+            </div>
+
+            <form id="submission-form" class="stack-form" action="#" method="get" novalidate>
+                <div class="form-group">
+                    <label for="student-name">Tên sinh viên</label>
+                    <input
+                        type="text"
+                        id="student-name"
+                        name="student-name"
+                        autocomplete="name"
+                        required
+                        aria-describedby="student-name-feedback"
+                    >
+                    <p class="form-hint" id="student-name-feedback"></p>
+                </div>
+                <div class="form-group">
+                    <label for="project-name">Tên dự án</label>
+                    <input
+                        type="text"
+                        id="project-name"
+                        name="project-name"
+                        required
+                        aria-describedby="project-name-feedback"
+                    >
+                    <p class="form-hint" id="project-name-feedback"></p>
+                </div>
+                <div class="form-group">
+                    <label for="project-url">URL dự án</label>
+                    <input
+                        type="url"
+                        id="project-url"
+                        name="project-url"
+                        placeholder="https://example.com"
+                        required
+                        aria-describedby="project-url-feedback"
+                    >
+                    <p class="form-hint" id="project-url-feedback" aria-live="polite"></p>
+                </div>
+                <div class="submission-actions">
+                    <button type="submit" class="btn btn-primary" id="submit-button">
+                        Nộp dự án
+                    </button>
+                    <button
+                        type="button"
+                        class="btn btn-outline"
+                        id="edit-submission-button"
+                        hidden
+                    >Cập nhật liên kết</button>
+                </div>
+                <p class="submission-alert" id="form-message" role="status" aria-live="polite" hidden></p>
+            </form>
+
+            <section
+                class="submission-result"
+                id="submission-result"
+                aria-labelledby="submission-result-title"
+                hidden
+            >
+                <h3 id="submission-result-title">Thông tin đã lưu trên thiết bị này</h3>
+                <dl class="submission-result__details">
+                    <div>
+                        <dt>Sinh viên</dt>
+                        <dd id="submitted-student"></dd>
+                    </div>
+                    <div>
+                        <dt>Dự án</dt>
+                        <dd id="submitted-project"></dd>
+                    </div>
+                    <div>
+                        <dt>Liên kết</dt>
+                        <dd><a id="submitted-link" href="https://example.com"></a></dd>
+                    </div>
+                    <div>
+                        <dt>Thời gian nộp</dt>
+                        <dd><time id="submitted-time"></time></dd>
+                    </div>
+                </dl>
+            </section>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <div class="page-footer__inner">
+            <strong>Project Milestone</strong>
+            <span>Thông tin học phần / nhóm: [Tên học phần hoặc nhóm]</span>
+            <span>&copy; 2026 Project Milestone. Bản demo học tập.</span>
+        </div>
+    </footer>
+</body>
+</html>
